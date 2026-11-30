@@ -1,0 +1,9 @@
+roll_no,name,department,semester,subject,marks,attendance,grade,support_needed
+1022,Adhishthi,AIDS,Sem1,Python,92,94,A+,No
+1082,Arti,AIDS,Sem1,IDS,88,90,A,No
+1103,Godawari,CSE,Sem1,Python,64,72,C,Yes
+1104,Prachi,CSE,Sem1,IDS,79,85,B,No
+1105,Snehal,AIML,Sem2,EngineeringMathematics,84,88,A,No
+1106,Vedatri,ENTC,Sem2,Python,55,68,D,Yes
+1107,Arya,CSE,Sem2,EngineeringMathematics,84,84.71,A,No
+1285,Prajakta,AIML,Sem2,IDS,95,96,A+,No
